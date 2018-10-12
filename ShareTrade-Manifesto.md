@@ -1,7 +1,7 @@
-Welcome to the ShareTrade wiki!
+Welcome to the ShareTrade manifesto. This document outlines details of a proposed company / platform that solve existing limitations of the startup equity ownership model.
 
 
-## The Problem
+# The Problem
 
 Startup founders face an unnecessary amount of risk. 
 
@@ -9,7 +9,7 @@ While VC’s and angels are able to reap the rewards of diversified interests in
 
 Even successful founders often aren’t able to leverage the value of their equity in their companies, because payouts require major liquidity events which may not be strategic or encouraged. 
 
-## The Solution 
+# The Solution 
 
 Founders are already members of communities of other founders who they trust and respect. This is often true even of founders who don’t participate in incubator programs. 
 
