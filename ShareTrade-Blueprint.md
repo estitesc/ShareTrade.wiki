@@ -1,4 +1,4 @@
-Welcome to the ShareTrade manifesto. This document outlines details of a proposed company / platform that solve existing limitations of the startup equity ownership model.
+Welcome to the ShareTrade blueprint. This document outlines details of a proposed company / platform that solve existing limitations of the startup equity ownership model.
 
 
 ## The Problem
@@ -23,17 +23,23 @@ A legal solution that creates the appropriate contracts for founders to cross-in
 
 Here are three proposed phases of development (V1, V2, V3) that incrementally build towards the eventual goals of the platform:
 
-**V1** is a technology platform enables one peer-to-peer equity exchange at a time, and could be as simple as a template that generates the appropriate documents required for the founders to achieve cross-investment.
+### V1
 
-[ Diagram explaining ] 
+Technology platform enables one peer-to-peer equity exchange at a time, and could be as simple as a template that generates the appropriate documents required for the founders to achieve cross-investment.
 
-**V2** enables the creation of web accounts which allow for an invitation based system to join equity pools composed of groups of founders, and generated contract types to support this groups.
+![](https://i.imgur.com/O2Qy5ij.png)
 
-[ Diagram explaining ]
+### V2
 
-**V3** allows early stage founders to donate an entire portion of their equity to the holding company in exchange for virtual shares which can then be freely exchanged with other founders via an online platform. In each transaction, participants must agree to a relative valuation. When liquidity is achieved for any asset owned by the holding company, the proceeds are distributed according to ownership of virtual shares.
+Enables the creation of web accounts which allow for an invitation based system to join equity pools composed of groups of founders, and generated contract types to support this groups.
 
-[ Diagram explaining ] 
+![](https://i.imgur.com/PDdrLsU.png)
+
+### V3
+
+Allows early stage founders to donate an entire portion of their equity to the holding company in exchange for virtual shares which can then be freely exchanged with other founders via an online platform. In each transaction, participants must agree to a relative valuation. When liquidity is achieved for any asset owned by the holding company, the proceeds are distributed according to ownership of virtual shares.
+
+![](https://i.imgur.com/DxYMO9U.png)
 
 ## Applications
 
@@ -81,4 +87,4 @@ The ability to achieve liquidity earlier on in the process means that companies 
 
 It’s less necessary to start companies that need to be highly profit motivated. If you are working on something with a double bottom line, you can leverage your virtual shares to trade with other founders who may be willing to swap simply because they believe your company will make the world a better place. 
 
-I hope that when ShareTrade becomes broadly used, individuals will feel more empowered to build the product they feel passionately about, rather than the one they think will more likely catch a VC’s eye. 
+Hopefully entrepreneurs who use ShareTrade will feel more empowered to build the product they are passionate about, rather than the one they think will most likely appeal to VC's.
