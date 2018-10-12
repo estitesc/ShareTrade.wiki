@@ -17,7 +17,9 @@ By allowing groups of founders to cross-invest in one another’s companies, you
 
 It’s the fastest path to realizing value from start-up equity for founders.
 
-The Technology: A legal solution that creates the appropriate contracts for founders to cross-invest without cash will be supported by a web platform that makes it easy to structure and monitor these deals.
+## The Technology
+
+A legal solution that creates the appropriate contracts for founders to cross-invest without cash will be supported by a web platform that makes it easy to structure and monitor these deals.
 
 V1 of this technology platform enables one peer-to-peer equity exchange at a time, and could be as simple as a template that generates the appropriate documents required for the founders to achieve cross-investment.
 
