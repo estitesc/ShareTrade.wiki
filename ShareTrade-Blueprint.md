@@ -41,6 +41,36 @@ Allows early stage founders to donate an entire portion of their equity to the S
 
 ![](https://i.imgur.com/DxYMO9U.png)
 
+## Legal Structure
+
+Because this would be a bit of an innovation, it will require new legal solutions. There are at least three potential legal hurdles, each of which will be explained along with potential solutions:
+
+### Transfer of Equity from Founder to Holding Co. 
+
+It is not legal to sell stock for $0, or to donate equity. This is an issue because ideally we'd want founders to be able to place their shares into ownership of ShareTrade without incurring any additional taxes or costs.
+
+This has two solutions. If the equity is transferred around incorporation time, then it may be allocated for a nominal sum ($0.01 per share or similar) and thus any excessive transfer of funds is avoided.
+
+However, limiting to incorporation time is not ideal in the sense that many potential ShareTrade users already have existing corporations. For these users, the use of a service-provider exemption would allow for the type of transfer that we want to create. 
+
+ShareTrade would provide a service, access to mentorship from its network of CEO's and founders, in exchange for the equity transfer from the founder. Of course, this equity transfer would then also be repaid in kind by the ownership of either virtual shares in one's own company, or a basket of securities that contains rights to liquidity on a variety of companies shares. 
+
+### Transfers of Virtual Securities within the Network
+
+Once founders have committed shares into the system using the service provider exemption as described above, then they would be issued virtual shares which could be traded with other founders who have taken the same action. These exchanges would be peer-to-peer and tracked in a straightforward database ledger determining ultimate ownership of virtual securities.
+
+In this way, the founder is able to diversify their asset portfolio from simply owning a right to be paid out on their own equity to holding that right for various company assets, all of which are officially owned by the holding company. 
+
+The legal risk here is that such a marketplace could be deemed a stock exchange, and hence subject to the myriad regulations and compliance requirements of an exchange. This would likely be prohibitive and it would be ideal for the ShareTrade trading platform to find a way to be exempt from stock exchange status, though how to achieve this is not yet clear.
+
+One potential way is never to issue any virtual shares or securities as such, and only to allow certain pools of founders to share equity, in this way it acts more like a fund and less like an exchange.
+
+### Being Paid out when Liquidity is Achieved
+
+When liquidity is finally achieved, it is possible that because the assets being paid out were never technically "owned" by the user (though this very dynamic may be what allows the stock exchange securities treatment to be avoided) the assets would pay out as income rather than long term cap gains, even if they were held for longer than 2 years. As such it might become less desirable to own shares through ShareTrade vs direct ownership.
+
+Hopefully even if this tax treatment became unavoidable, it would still be advantageous compared to only holding shares in one's own company, which lacks diversification. However, if a competitor or alternate solution was able to achieve advantageous tax treatment in this regard, it would be a clear winner compared to paying income tax.
+
 ## Applications
 
 Allowing the creation of pools for community cross-investment (V2 above) is an on-boarding strategy that makes it appealing and seamless for founders to join the platform and creates network effects (i.e. if you want to trade shares with me, you also need to create a ShareTrade account).
